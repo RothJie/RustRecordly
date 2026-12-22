@@ -1,0 +1,159 @@
+/* ============================================================
+   Recordly UI · 主题系统
+   ------------------------------------------------------------
+   主主题严格基于《UI 设计规范与色彩体系》：
+     主色   #3363B6
+     背景   rgba(255, 255, 255, 0.9)
+     选中色 #006FD3
+     指示线 #799BD4
+     徽章   #C73036
+
+   字体规范：
+     标题 Rajdhani + 微软雅黑
+     数据 Share Tech Mono
+     正文 微软雅黑
+
+   通过 <html data-theme="..."> 切换主题。
+   ============================================================ */
+
+:root {
+  /* ---------- 字体令牌（规范固定，不随主题变化） ---------- */
+  --font-heading: 'Rajdhani', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  --font-data: 'Share Tech Mono', 'Consolas', 'Courier New', monospace;
+  --font-body: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif;
+
+  --fs-title: 26px;
+  --fs-h2: 18px;
+  --fs-h3: 15px;
+  --fs-body: 13px;
+  --fs-data: 13px;
+  --fs-small: 11px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --shadow-panel: 0 8px 30px rgba(20, 40, 80, 0.10);
+  --transition: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===================== 主主题 · 浅色（规范） ===================== */
+html[data-theme='light'] {
+  --color-primary: #3363b6;
+  --color-bg: rgba(255, 255, 255, 0.9);
+  --color-selected: #006fd3;
+  --color-indicator: #799bd4;
+  --color-badge: #c73036;
+
+  /* 派生中性色 */
+  --surface-app: #eef2f8;
+  --surface-panel: #ffffff;
+  --surface-panel-2: #f6f8fc;
+  --surface-inset: #e9eef6;
+  --surface-hover: rgba(51, 99, 182, 0.08);
+  --surface-active: rgba(51, 99, 182, 0.14);
+  --border-color: #d8e0ee;
+  --border-strong: #b9c7df;
+
+  /* 文本 */
+  --text-strong: #16233d;
+  --text-base: #33415c;
+  --text-muted: #7c8aa3;
+  --text-on-primary: #ffffff;
+
+  /* 功能色 */
+  --color-success: #2f9e6f;
+  --color-warning: #d98324;
+  --color-danger: #c73036;
+  --color-recording: #c73036;
+
+  /* 时间轴轨道色 */
+  --track-video: #3363b6;
+  --track-audio: #2f9e6f;
+  --track-camera: #7b5ec4;
+  --track-caption: #d98324;
+  --track-effect: #c2568b;
+
+  --playhead-color: #c73036;
+  --grid-line: rgba(51, 99, 182, 0.09);
+  --backdrop: rgba(22, 35, 61, 0.35);
+}
+
+/* ===================== 主题 · 深色 ===================== */
+html[data-theme='dark'] {
+  --color-primary: #5b8ce8;
+  --color-bg: rgba(22, 28, 40, 0.92);
+  --color-selected: #3d9bff;
+  --color-indicator: #799bd4;
+  --color-badge: #e04850;
+
+  --surface-app: #10151f;
+  --surface-panel: #1a2231;
+  --surface-panel-2: #212b3d;
+  --surface-inset: #0d121b;
+  --surface-hover: rgba(91, 140, 232, 0.12);
+  --surface-active: rgba(91, 140, 232, 0.22);
+  --border-color: #2c3850;
+  --border-strong: #41516f;
+
+  --text-strong: #eef3ff;
+  --text-base: #c3cee2;
+  --text-muted: #8494b0;
+  --text-on-primary: #ffffff;
+
+  --color-success: #3ecf91;
+  --color-warning: #f0a441;
+  --color-danger: #e04850;
+  --color-recording: #ff4d55;
+
+  --track-video: #5b8ce8;
+  --track-audio: #3ecf91;
+  --track-camera: #a98bf0;
+  --track-caption: #f0a441;
+  --track-effect: #e873ad;
+
+  --playhead-color: #ff4d55;
+  --grid-line: rgba(150, 180, 235, 0.08);
+  --backdrop: rgba(0, 0, 0, 0.6);
+
+  --shadow-panel: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* ===================== 主题 · 午夜蓝（第三种，体现多主题支持） ===================== */
+html[data-theme='midnight'] {
+  --color-primary: #4a7fd4;
+  --color-bg: rgba(16, 24, 48, 0.94);
+  --color-selected: #2f9be0;
+  --color-indicator: #6f9fd8;
+  --color-badge: #d9455f;
+
+  --surface-app: #0a1024;
+  --surface-panel: #131c3a;
+  --surface-panel-2: #1a2648;
+  --surface-inset: #080d1c;
+  --surface-hover: rgba(74, 127, 212, 0.14);
+  --surface-active: rgba(74, 127, 212, 0.24);
+  --border-color: #24325c;
+  --border-strong: #3a4b7d;
+
+  --text-strong: #eaf1ff;
+  --text-base: #b9c8e8;
+  --text-muted: #7387b0;
+  --text-on-primary: #ffffff;
+
+  --color-success: #38c9a0;
+  --color-warning: #e6a94b;
+  --color-danger: #e0526c;
+  --color-recording: #ff5470;
+
+  --track-video: #4a7fd4;
+  --track-audio: #38c9a0;
+  --track-camera: #9b86e8;
+  --track-caption: #e6a94b;
+  --track-effect: #dd6fa6;
+
+  --playhead-color: #ff5470;
+  --grid-line: rgba(120, 160, 220, 0.08);
+  --backdrop: rgba(0, 4, 16, 0.7);
+
+  --shadow-panel: 0 8px 34px rgba(0, 0, 0, 0.55);
+}
